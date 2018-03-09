@@ -1,1 +1,5 @@
 Welcome to the atrs-batch wiki!
+
+* Download user manual (for Japanese)
+
+    * [2.0.1.RELEASE](https://github.com/Macchinetta/atrs-batch/wiki/docs/2.0.1.RELEASE/ATRS-Batch-Doc.pdf)
