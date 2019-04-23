@@ -4,4 +4,6 @@ Welcome to the atrs-batch wiki!
 
     * [2.1.1.RELEASE](https://github.com/Macchinetta/atrs-batch/wiki/docs/2.1.1.RELEASE/ATRS-Batch-Doc.pdf)
 
+    * [2.0.2.RELEASE](https://github.com/Macchinetta/atrs-batch/wiki/docs/2.0.2.RELEASE/ATRS-Batch-Doc.pdf)
+
     * [2.0.1.RELEASE](https://github.com/Macchinetta/atrs-batch/wiki/docs/2.0.1.RELEASE/ATRS-Batch-Doc.pdf)
